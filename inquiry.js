@@ -26,7 +26,7 @@
       </select></label>
       <label>내용<textarea name="message" required maxlength="2000" rows="5" placeholder="원하는 크기, 쓰실 곳, 받고 싶은 날짜"></textarea></label>
       <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <p class="privacy">수집 항목: 이름, 연락처, 문의 내용 · 목적: 문의 답변 · 보관 기간: [보관 기간]<br>동의하지 않으실 수 있으며, 이 경우 문의를 보낼 수 없습니다.</p>
+      <p class="privacy">수집 항목: 이름, 연락처, 문의 내용 · 목적: 문의 답변 · 보관 기간: 문의일로부터 1년 (지난 뒤 삭제)<br>동의하지 않으실 수 있으며, 이 경우 문의를 보낼 수 없습니다.</p>
       <label class="agree"><input type="checkbox" name="agree" required> 개인정보 수집 · 이용에 동의합니다</label>
       <button type="submit">문의 보내기</button>
       <p class="result" role="status"></p>

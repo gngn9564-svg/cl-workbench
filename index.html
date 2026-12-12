@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>[내 공방 이름] — 원목 주문가구</title>
+<title>클 작업대 — 원목 주문가구</title>
 <style>
   :root{
     --wood:#8a5a36; --wood-dark:#5b3a22; --wood-light:#e9d8c4;
@@ -109,7 +109,7 @@
   <div class="wrap bar">
     <a class="logo" href="#top">
       <span class="logo-mark"></span>
-      <span><b>[내 공방 이름]</b><small>원목 주문가구 전문</small></span>
+      <span><b>클 작업대</b><small>원목 주문가구 전문</small></span>
     </a>
     <nav><ul>
       <li><a href="#furniture">만드는 가구</a></li>
@@ -196,14 +196,14 @@
 
 <footer>
   <div class="wrap">
-    <div>[내 공방 이름] · [공방 주소] · 사업자등록번호 [번호]</div>
-    <div>© [내 공방 이름]</div>
+    <div>클 작업대 · [공방 주소] · 전화 <span data-phone-text>[전화번호]</span> · 사업자등록번호 [번호]</div>
+    <div>© 클 작업대</div>
   </div>
 </footer>
 
 <script>
   // ★ 전화번호는 여기 한 곳에만 적으면 전화 버튼 두 개가 눌러서 걸리게 바뀝니다. 예: '02-000-0000'
-  const PHONE = '';
+  const PHONE = '010-1234-5678';
 
   if (PHONE) {
     document.querySelectorAll('[data-phone]').forEach(a => { a.href = 'tel:' + PHONE.replace(/[^0-9+]/g, ''); a.textContent = '전화 문의 ' + PHONE; });

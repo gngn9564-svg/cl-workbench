@@ -126,7 +126,7 @@
     <h1>한 점부터,<br>내 집 크기에 맞춘 원목가구</h1>
     <p>상담 후 도면을 그려 드리고, 고르신 나무와 마감으로 만듭니다</p>
     <div class="buttons">
-      <a class="btn main" data-phone href="#ask">전화 문의 (번호 준비 중)</a>
+      <a class="btn main" data-phone href="#ask">문의 남기기</a>
       <a class="btn" href="#order">주문 절차 보기</a>
     </div>
   </div>
@@ -189,7 +189,7 @@
     <div class="band">
       <h2>주문 문의</h2>
       <p>원하는 크기 · 사진 · 쓰실 곳을 알려 주세요.<br>전화: <span class="blank" data-phone-text>[전화번호]</span> · 이메일: <span class="blank">[이메일]</span></p>
-      <div class="buttons"><a class="btn main" data-phone href="#ask">전화 문의 (번호 준비 중)</a></div>
+
     </div>
   </section>
 </main>
@@ -216,5 +216,6 @@
   document.querySelector('#price tbody').innerHTML = Object.entries(PRICES).map(([wood, p]) =>
     '<tr><th scope="row">' + wood + '</th>' + SIZES.map((s, i) => '<td data-size="' + s + '">' + (p[i] || '—') + '</td>').join('') + '</tr>').join('');
 </script>
+<script src="inquiry.js"></script>
 </body>
 </html>
